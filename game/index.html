@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunny Plot — a tiny gardening game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #79b657; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas { display: block; width: 1280px; height: 800px; max-width: 100vw; max-height: 100vh; }
+  #help { position: fixed; left: 10px; bottom: 8px; font: 12px sans-serif; color: rgba(255,255,255,0.85); }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<div id="help">Sunny Plot · click a bed to use the selected tool · 1/2/3 tools · N end day · S sell · B buy seeds</div>
+<script type="module">
+  import { start } from './src/main.js';
+  start();
+</script>
+</body>
+</html>
